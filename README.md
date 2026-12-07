@@ -6,6 +6,18 @@
 
 目前支持 SRun + CAS、SRun 本地认证（challenge + xEncode）和 Dr.COM `legacy`/`eportal`/`v1`。
 
+## 宣传视频 / Promo Video
+
+<p align="center">
+  <a href="https://www.bilibili.com/video/BV1sckRzJEAP">
+    <img src="docs/assets/bilibili-cover.jpg" width="720" alt="ConnectU 宣传视频：通用校园网登录脚本">
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://www.bilibili.com/video/BV1sckRzJEAP"><strong>▶ 在 Bilibili 观看宣传视频</strong></a>
+</p>
+
 ## 当前支持高校 / Supported Universities
 
 | 高校 / University | 配置文件 / Config | 门户 / Portal | 登录能力 / Sign-in | 贡献者 / Contributor |
