@@ -1,6 +1,6 @@
 # ConnectU
 
-通用校园网认证脚本，目前支持 SRun + CAS 和 Dr.COM `legacy`/`eportal`/`v1`。
+通用校园网认证脚本，目前支持 SRun + CAS、SRun 本地认证（challenge + xEncode）和 Dr.COM `legacy`/`eportal`/`v1`。
 
 ## 当前支持高校 / Supported Universities
 
@@ -9,6 +9,7 @@
 | 哈尔滨工业大学（深圳）<br>Harbin Institute of Technology, Shenzhen | `schools/HITSZ.toml` | SRun + CAS | 账号密码、多因子认证、学校 APP 扫码<br>Password, MFA, APP QR login | @Tang-haohan |
 | 重庆大学<br>Chongqing University | `schools/CQU.toml` | Dr.COM ePortal | 本地账号密码<br>Local account and password | @za-embedded |
 | 南京大学<br>Nanjing University | `schools/NJU.toml` | Dr.COM v1 JSON | 本地账号密码<br>Local account and password | cin.get(ch) |
+| 清华大学<br>Tsinghua University | `schools/THU.toml` | SRun 本地认证 | 本地账号密码<br>Local account and password | @Keee7 |
 
 高校列表以 `schools/` 中现有配置为准，更多学校持续加入中。
 
@@ -137,6 +138,7 @@ python3 ConnectU.py --qr --qr-image ./login-qr.png
 schools/CQU.toml
 schools/HITSZ.toml
 schools/NJU.toml
+schools/THU.toml
 ```
 
 新增学校时复制模板，修改 `id`、域名、路径和认证参数，并将文件名
@@ -146,6 +148,9 @@ schools/NJU.toml
 portal_driver = "srun"
 identity_driver = "cas"
 password.cipher = "aes-cbc-prefix64"
+
+portal_driver = "srun"
+identity_driver = "local"
 
 portal_driver = "drcom"
 identity_driver = "local"
